@@ -1,0 +1,2 @@
+"C:AUDUSD", "C:USDCAD",
+         "C:NZDUSD", "C:EURGBP", "C:EURJPY", "C:GBPJPY", "C:XAUUSD"
