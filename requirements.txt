@@ -1,0 +1,5 @@
+requests
+pandas
+numpy
+MetaTrader5
+pygame  # Optional for sound alerts
